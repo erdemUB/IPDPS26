@@ -1,4 +1,4 @@
-# LouvainConvGuarantee
+# Parallel Louvain Algorithms with Convergence Guarantee
 
 Here we explain how to compile the codes.
 
@@ -41,3 +41,16 @@ Example output:
     1 1
     2 0
     3 1
+
+
+Please cite the paper if you use the code
+-----------
+```
+@inproceedings{Niu26,
+author={Niu, Jason and Ozkaya, Yusuf and Sarıyüce, Ahmet Erdem and Catalyurek, Umit},
+title = {Parallel Louvain Algorithms with Convergence Guarantee},
+year = {2026},
+doi = {},
+booktitle = {Proceedings of the 40th IEEE International Parallel & Distributed Processing Symposium (IPDPS)}
+}
+```
